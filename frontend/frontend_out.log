@@ -1,0 +1,17 @@
+
+> supplier-selection-frontend@1.0.0 dev
+> next dev
+
+   ▲ Next.js 14.0.4
+   - Local:        http://localhost:3000
+   - Environments: .env.local
+
+ ✓ Ready in 1888ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 2.1s (467 modules)
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 1310ms (1115 modules)
+ ✓ Compiled /suppliers in 218ms (1107 modules)
+ ✓ Compiled /procurement in 193ms (1113 modules)
+ ✓ Compiled /quotations in 251ms (1119 modules)
+ ✓ Compiled /evaluation in 351ms (1127 modules)
